@@ -369,7 +369,8 @@ def AddPeriodicWrapperAndIndices(inPoints: np.array,inCellVectors,inConstraints:
         arrAllIndices = np.array(list(range(len(inPoints))))
         arrAllPoints = np.copy(inPoints)
         lstNewIndices.append(arrAllIndices)
-        for i in range(3):
+        int_dim = np.shape(inPoints)[1]
+        for i in range(int_dim):
                 if lstPeriodic[i] == 'p':
                         blnAdd = False
                         j = inConstraints[i]

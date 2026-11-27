@@ -149,12 +149,13 @@ arr_sigma_9 = gf.GetMatrixFromAxisAngle(arrAxis, arrCSL[0,1])
 
 # %%
 arr_sigmas = np.array([1,3,49,7,21,147])
+arr_lambdas = np.array([1,3,6,4,5,2])
 lst_markers = [".","1","2","3","4", "o"]
 
 lst_fill = ["top","bottom","left", "right", "none", "none"]
 lst_colours = ['black',"blue","green","red","purple","gray"]
 arr_rows = np.argsort(arr_sigmas)[::-1]
-lst_legend = list(map(lambda x: '$\\Sigma$' + str(x), arr_sigmas[arr_rows]))
+lst_legend = list(map(lambda x: '$\\Sigma_{1,' + str(arr_lambdas[x]) + '} = ' + str(arr_sigmas[x]) + '$' , arr_rows))
 #%%
 x = 5 
 for r in arr_rows:
@@ -167,6 +168,7 @@ for r in arr_rows:
     else:
         plt.scatter(i[:,0],i[:,1],s=250,linewidths=2,c=lst_colours[x], marker =MarkerStyle(lst_markers[x],fillstyle="none"))
     x -= 1
+plt.tight_layout()
 plt.legend(lst_legend)
 plt.axis('off') 
 plt.show()
@@ -182,6 +184,7 @@ for r in arr_rows:
     else:
         plt.scatter(i[:,0],i[:,1],s=250,linewidths=2,c=lst_colours[x], marker =MarkerStyle(lst_markers[x],fillstyle="none"))
     x -= 1
+plt.tight_layout()
 plt.legend(lst_legend)
 plt.axis('off') 
 plt.show()
@@ -197,6 +200,7 @@ for r in arr_rows:
     else:
         plt.scatter(i[:,0],i[:,1],s=250,linewidths=2,c=lst_colours[x], marker =MarkerStyle(lst_markers[x],fillstyle="none"))
     x -= 1
+plt.tight_layout()
 plt.legend(lst_legend)
 plt.axis('off') 
 plt.show()

@@ -5,7 +5,7 @@ import GeometryFunctions as gf
 import GeneralLattice as gl
 import LatticeDefinitions as ld
 from scipy import spatial, optimize, ndimage, stats 
-from skimage.morphology import skeletonize, thin, medial_axis, remove_small_holes, remove_small_objects, skeletonize_3d, binary_dilation
+from skimage.morphology import skeletonize, thin, medial_axis, remove_small_holes, remove_small_objects, binary_dilation
 from scipy.cluster.vq import kmeans,vq
 from scipy.interpolate import RectBivariateSpline, RegularGridInterpolator
 from skimage.filters import gaussian, threshold_otsu
