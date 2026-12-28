@@ -7,7 +7,7 @@ import LatticeDefinitions as ld
 import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D
 import itertools as it
-import CSLandDSCGraphs as CD
+import PhD_chapter7.CSLandDSCGraphs as CD
 import LAMMPSTool as LT
 #from sympy import Matrix, ZZ
 #from sympy.matrices.normalforms import hermite_normal_form

@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import LatticeDefinitions as ld
 import GeometryFunctions as gf
 import GeneralLattice as gl
-import LAMMPSDump as LD
+import Archie.LAMMPSDump as LD
 import sys
 
 intCounter = int(1)

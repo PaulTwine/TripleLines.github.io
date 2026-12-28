@@ -11,7 +11,7 @@ from mpl_toolkits.mplot3d import Axes3D
 import copy as cp
 from scipy import spatial
 from scipy import optimize
-import AxisSigmaDeltaStores as AS
+import PhD_chapter6.AxisSigmaDeltaStores as AS
 import MiscFunctions as mf
 #%%
 strRoot = '/home/p17992pt/csf4_scratch/TJ/Axis001/TJSigma5/0/'
