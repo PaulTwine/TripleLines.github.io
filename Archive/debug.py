@@ -2,7 +2,7 @@ import numpy as np
 import LatticeDefinitions as ld
 import GeometryFunctions as gf
 import GeneralLattice as gl
-import LAMMPSDump as LD
+import Archie.LAMMPSDump as LD
 import scipy as sc
 import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D
